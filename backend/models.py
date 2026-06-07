@@ -10,3 +10,4 @@ class Student(Base):
     name = Column(String)
     email = Column(String)
     degree = Column(String)
+    skills = Column(String)
